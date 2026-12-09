@@ -183,7 +183,12 @@ def head(key, lang, path, root, extra_ld):
     m = META[(key, lang)]
     tr_path, en_path = (path, counterpart(key, lang)) if lang == "tr" else (counterpart(key, lang), path)
     is_atlas = key != "home"
-    fonts = FONTS.format(extra="&family=IM+Fell+English+SC" if is_atlas else "")
+    if is_atlas:
+        fonts = FONTS.format(extra="&family=IM+Fell+English+SC")
+    else:
+        fonts = FONTS.format(extra="&family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400").replace(
+            "Cinzel:wght@500;700", "Cinzel:wght@400;500;600;700")
+    home_css = "" if is_atlas else f'\n<link rel="stylesheet" href="{root}assets/home.css">'
     ui = UI[lang]
     other_locale = UI["en" if lang == "tr" else "tr"]["locale"]
     return f"""<!doctype html>
@@ -198,7 +203,7 @@ def head(key, lang, path, root, extra_ld):
 <link rel="alternate" hreflang="tr" href="{url_of(tr_path)}">
 <link rel="alternate" hreflang="en" href="{url_of(en_path)}">
 <link rel="alternate" hreflang="x-default" href="{url_of(tr_path)}">
-<meta name="theme-color" content="#0C3436">
+<meta name="theme-color" content="{"#0C3436" if is_atlas else "#0a0706"}">
 <meta name="geo.region" content="TR-07">
 <meta name="geo.placename" content="Antalya">
 <meta property="og:type" content="{'article' if is_atlas else 'website'}">
@@ -219,10 +224,13 @@ def head(key, lang, path, root, extra_ld):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{fonts}">
-<link rel="stylesheet" href="{root}assets/style.css">
+<link rel="stylesheet" href="{root}assets/style.css">{home_css}
 <script src="{root}assets/app.js" defer></script>
 {extra_ld}
 </head>"""
+
+
+NAV_LANG = {"Meyer 1570": "de", "Liechtenauer": "de", "Fiore": "it"}
 
 
 def header(key, lang, path, root):
@@ -237,13 +245,15 @@ def header(key, lang, path, root):
         else:
             h = home + href
             cur = ' aria-current="page"' if page_path(key, lang).endswith(href) and not on_home else ""
-        links.append(f'<a href="{h}"{cur}>{esc(label)}</a>')
+        name_lang = NAV_LANG.get(label)
+        lang_attr = f' lang="{name_lang}"' if name_lang else ""
+        links.append(f'<a href="{h}"{cur}{lang_attr}>{esc(label)}</a>')
     tr_href = root + (path if lang == "tr" else counterpart(key, lang))
     en_href = root + (path if lang == "en" else counterpart(key, lang))
     lang_sw = (f'<div class="lang" role="group" aria-label="Dil / Language">'
                f'<a href="{tr_href or "./"}" hreflang="tr" lang="tr" aria-current="{str(lang == "tr").lower()}">TR</a>'
                f'<a href="{en_href}" hreflang="en" lang="en" aria-current="{str(lang == "en").lower()}">EN</a></div>')
-    return f"""<body>
+    return f"""<body{' class="home"' if on_home else ''}>
 <a class="skip" href="#main">{ui['skip']}</a>
 <header class="site-head">
   <div class="wrap">
@@ -275,7 +285,7 @@ def footer(key, lang, root):
       <li><a href="{MAPS}" rel="noopener" target="_blank">Google Maps</a></li>
     </ul></div>
   </div>
-  <div class="wrap copy">© {datetime.date.today().year} Lycian Fighters · Antalya HEMA</div>
+  <div class="wrap copy">© {datetime.date.today().year} <span lang="en">Lycian Fighters</span> · Antalya HEMA</div>
 </footer>
 </body>
 </html>
@@ -455,7 +465,7 @@ def extras():
 <p><a href="{SITE_URL}/">Ana sayfa</a> · <a href="{SITE_URL}/en/">Home (English)</a></p></div></main></body></html>
 """)
     os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
-    for f in ("style.css", "app.js"):
+    for f in ("style.css", "home.css", "app.js"):
         shutil.copyfile(os.path.join(SRC, "assets", f), os.path.join(OUT, "assets", f))
 
 

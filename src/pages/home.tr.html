@@ -1,146 +1,268 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="candle" color-interpolation-filters="sRGB">
+    <feColorMatrix type="matrix" values=".3 .59 .11 0 0  .3 .59 .11 0 0  .3 .59 .11 0 0  0 0 0 1 0"/>
+    <feComponentTransfer>
+      <feFuncR type="table" tableValues=".03 .09 .36 .7 .86"/>
+      <feFuncG type="table" tableValues=".05 .07 .22 .48 .62"/>
+      <feFuncB type="table" tableValues=".06 .07 .11 .24 .34"/>
+    </feComponentTransfer>
+  </filter>
+</svg>
+
 <section class="hero" aria-labelledby="hero-title">
-  <div class="wrap">
-    <div>
-      <div class="eyebrow">HEMA Antalya · <span lang="en">Historical European Martial Arts</span></div>
-      <h1 id="hero-title">Antalya HEMA Kulübü<span><span lang="en">Lycian Fighters</span> · Tarihi Avrupa Dövüş Sanatları</span></h1>
-      <p class="lead">Antalya'nın ilk HEMA kulübüyüz. Orta Çağ ve Rönesans ustalarının el yazmalarından uzun kılıç (longsword) çalışıyoruz. Antrenmanlarımızı Uncalı'daki 4x4 Sport Center'da yapıyoruz.</p>
-      <div class="cta">
-        <a class="btn btn-gold" href="#ansiklopedi">HEMA Ansiklopedisi</a>
-        <a class="btn btn-ghost" href="https://www.instagram.com/lycian.fighters/" rel="noopener" target="_blank">{{icon:instagram}}Instagram</a>
-      </div>
-    </div>
-    <img class="hero-art" src="{{root}}img/brand/banner.webp" width="480" height="1179" alt="Lycian Fighters flaması: petrol yeşili zemin üzerinde altın kanatlı aslan (grifon) ve Yunan meander bordürü" fetchpriority="high">
+  <div class="plate lit">
+    <img src="{{root}}img/meyer/037.webp" width="430" height="480" fetchpriority="high"
+      alt="Joachim Meyer, 1570: C plakası, ortadaki çift">
+    <div class="shade"></div>
+    <svg class="edge" viewBox="0 0 430 480" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="edgeGrad" x1="121" y1="119" x2="238" y2="52" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#9A7631" stop-opacity="0"/><stop offset=".55" stop-color="#E0C27A"/><stop offset="1" stop-color="#9A7631" stop-opacity=".2"/>
+        </linearGradient>
+        <filter id="glint" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <path class="line" d="M121 119 L238 52"/>
+      <path class="line" d="M205 74 L197 3" style="opacity:.45"/>
+      <path class="sweep" d="M121 119 L238 52" pathLength="136"/>
+    </svg>
   </div>
+  <div class="hero-copy">
+    <p class="kicker">HEMA Antalya · <span lang="en">Historical European Martial Arts</span></p>
+    <h1 id="hero-title"><span class="l pre">Antalya</span> <span class="l">HEMA</span> <span class="l">Kulübü</span> <span class="sub"><span lang="en">Lycian Fighters</span> · Tarihi Avrupa Dövüş Sanatları</span></h1>
+    <p class="lead">Antalya'nın ilk HEMA kulübüyüz. Orta Çağ ve Rönesans ustalarının el yazmalarından uzun kılıç (longsword) çalışıyoruz. Antrenmanlarımızı Uncalı'daki 4x4 Sport Center'da yapıyoruz.</p>
+    <div class="cta">
+      <a class="btn primary" href="#ansiklopedi">HEMA Ansiklopedisi<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      <a class="btn ghost" href="https://www.instagram.com/lycian.fighters/" rel="noopener" target="_blank">{{icon:instagram}}<span>Instagram</span></a>
+    </div>
+  </div>
+  <div class="platecap" aria-hidden="true"><p><span lang="de">Joachim Meyer</span>, 1570 · C plakası</p></div>
 </section>
 
-<section class="section" id="kulup" aria-labelledby="kulup-t">
-  <div class="wrap two">
+<section class="sec" id="kulup" aria-labelledby="kulup-t" style="--lx:18%;--ly:12%">
+  <div class="wrap spread">
     <div>
-      <div class="section-head">
-        <div class="eyebrow">Kulüp</div>
-        <h2 class="title" id="kulup-t"><span lang="en">Lycian Fighters</span>: Antalya'da HEMA</h2>
-      </div>
+      <span class="label">Kulüp</span>
+      <h2 id="kulup-t"><span lang="en">Lycian Fighters</span>: Antalya'da HEMA</h2>
       <div class="prose">
         <p>Lycian Fighters, Tarihi Avrupa Dövüş Sanatları (HEMA) branşının Antalya'daki ilk kulübüdür. Kulübün adı, Antalya'nın köklerinin uzandığı Likya uygarlığından gelir.</p>
+        <figure class="inset crop">
+          <div class="lit" style="--gx:42%;--gy:34%">
+            <img src="{{root}}img/meyer/030.webp" width="620" height="715" loading="lazy" alt="" style="object-position:50% 34%">
+          </div>
+          <figcaption><span lang="de">Joachim Meyer</span>, 1570 · Crossguard'ın üstünden kavrayıp iki kolun üstünden kaldırma</figcaption>
+        </figure>
         <p>Hikâye, 4 Nisan 2026'da Antalya'da düzenlenen ilk uzun kılıç semineriyle başladı. Kulübün kurucusu ve başkanı İsmail Can Doğan'dır. Kulübü kurma fikri, Türkiye'de bu disiplini 10 yılı aşkın süredir icra eden ve öğreten İstanbul Kadıköy merkezli Free Fighters Guild'in kurucusu Burak Yarar ile kurulan iletişimle şekillendi.</p>
+        <p class="quote">“Sahne gösterisi ya da tarihi canlandırma yapmıyoruz. Eski kitapları inceliyor, teknikleri modern koruyucu ekipmanla deniyor ve turnuvalarda yarışıyoruz.”</p>
         <p>Bugün Uncalı'daki kapalı spor salonunda düzenli antrenman yapıyoruz. Ağırlıklı olarak uzun kılıç çalışıyoruz; programımıza kılıç (sabre) ve Türk kılıcını da eklemeyi planlıyoruz. Yalnızca Avrupa kaynaklı tekniklerle sınırlı kalmayacağız.</p>
       </div>
-      <p class="quote">“Sahne gösterisi ya da tarihi canlandırma yapmıyoruz. Eski kitapları inceliyor, teknikleri modern koruyucu ekipmanla deniyor ve turnuvalarda yarışıyoruz.”</p>
+      <aside class="goals" aria-labelledby="hedef-t">
+        <h3 id="hedef-t">2027 hedeflerimiz</h3>
+        <ul>
+          <li>Antalya'da, Türkiye'nin dört bir yanından katılımcıların yer alacağı büyük bir HEMA turnuvası düzenlemek.</li>
+          <li>Akdeniz bölgesinin en aktif ve büyüyen HEMA topluluklarından biri olmak; ulusal ve uluslararası organizasyonlarda yer almak.</li>
+        </ul>
+      </aside>
     </div>
-    <aside class="panel" aria-labelledby="hedef-t">
-      <h3 id="hedef-t">2027 hedeflerimiz</h3>
-      <ul>
-        <li>Antalya'da, Türkiye'nin dört bir yanından katılımcıların yer alacağı büyük bir HEMA turnuvası düzenlemek.</li>
-        <li>Akdeniz bölgesinin en aktif ve büyüyen HEMA topluluklarından biri olmak; ulusal ve uluslararası organizasyonlarda yer almak.</li>
-      </ul>
-    </aside>
+    <figure class="inset tall">
+      <div class="lit" style="--gx:42%;--gy:30%">
+        <img src="{{root}}img/meyer/030.webp" width="620" height="715" loading="lazy" alt="" style="object-position:50% 40%">
+      </div>
+      <figcaption><span lang="de">Joachim Meyer</span>, 1570 · Crossguard'ın üstünden kavrayıp iki kolun üstünden kaldırma</figcaption>
+    </figure>
   </div>
 </section>
 
-<div class="divider" aria-hidden="true"></div>
+<figure class="band wide">
+  <div class="lit" style="--gx:46%;--gy:36%">
+    <img src="{{root}}img/meyer/063.webp" width="1100" height="718" loading="lazy"
+      alt="Joachim Meyer, 1570: Windhau plakası">
+  </div>
+  <figcaption><span lang="de">Joachim Meyer</span>, 1570 · <span lang="de">Windhau</span> plakası</figcaption>
+</figure>
 
-<section class="section alt" id="hema-nedir" aria-labelledby="hema-t">
+<section class="sec" id="hema-nedir" aria-labelledby="hema-t" style="--lx:50%;--ly:28%">
+  <div class="wrap essay">
+    <span class="label">HEMA nedir?</span>
+    <h2 id="hema-t">Tarihi Avrupa Dövüş Sanatları</h2>
+    <p class="intro dropcap">HEMA (<span lang="en">Historical European Martial Arts</span>), 14. yüzyıldan 19. yüzyıla kadar Avrupa'da gelişen silahlı ve silahsız dövüş sistemlerinin bütünüdür.</p>
+    <hr class="hair" style="margin:2.4rem 0">
+    <div class="prose">
+      <figure class="inset margin">
+        <div class="lit" style="--gx:50%;--gy:34%">
+          <img src="{{root}}img/fiore/161.webp" width="341" height="287" loading="lazy" alt="">
+        </div>
+        <figcaption><span lang="it">Fiore dei Liberi</span> · Birinci <span lang="en">Remedy Master</span></figcaption>
+      </figure>
+      <p>Bu sistemler, dönemin ustalarının yazdığı özgün el yazması kılıç kılavuzlarına dayanarak yeniden inşa edilir. Orta Çağ ve Rönesans'ın kılıç ustaları bilgilerini ders vererek, paralı askerlik yaparak ya da soylulara hizmet ederek aktardı. Bugün HEMA'nın kaynaklarının büyük bölümü bu ustaların metinlerinden gelir.</p>
+      <p>Asya dövüş sanatlarından en önemli farkı şudur: Avrupa'nın tarihi dövüş gelenekleri usta-çırak zinciriyle kesintisiz olarak günümüze ulaşmadı. Bu yüzden branş, kaynak metinler ve dönem sanatındaki tasvirler üzerinden yeniden kurulur. Geleneğin bir kısmı ise modern spor eskrimine dönüştü.</p>
+      <p>HEMA'yı ayıran şey sınamadır. Pratisyenler eski kitapları inceler, teknikleri modern koruyucu ekipmanla serbest dövüşte dener ve turnuvalarda yarışır. Böylece bir tekniğin gerçek bir karşılaşmada işe yarayıp yaramadığı görülür.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="disiplinler" aria-labelledby="dis-t" style="padding-top:0;--lx:80%;--ly:40%">
   <div class="wrap">
-    <div>
-      <div class="section-head">
-        <div class="eyebrow">HEMA nedir?</div>
-        <h2 class="title" id="hema-t">Tarihi Avrupa Dövüş Sanatları</h2>
-        <p>HEMA (Historical European Martial Arts), 14. yüzyıldan 19. yüzyıla kadar Avrupa'da gelişen silahlı ve silahsız dövüş sistemlerinin bütünüdür.</p>
-      </div>
-      <div class="prose">
-        <p>Bu sistemler, dönemin ustalarının yazdığı özgün el yazması kılıç kılavuzlarına dayanarak yeniden inşa edilir. Orta Çağ ve Rönesans'ın kılıç ustaları bilgilerini ders vererek, paralı askerlik yaparak ya da soylulara hizmet ederek aktardı. Bugün HEMA'nın kaynaklarının büyük bölümü bu ustaların metinlerinden gelir.</p>
-        <p>Asya dövüş sanatlarından en önemli farkı şudur: Avrupa'nın tarihi dövüş gelenekleri usta-çırak zinciriyle kesintisiz olarak günümüze ulaşmadı. Bu yüzden branş, kaynak metinler ve dönem sanatındaki tasvirler üzerinden yeniden kurulur. Geleneğin bir kısmı ise modern spor eskrimine dönüştü.</p>
-        <p>HEMA'yı ayıran şey sınamadır. Pratisyenler eski kitapları inceler, teknikleri modern koruyucu ekipmanla serbest dövüşte dener ve turnuvalarda yarışır. Böylece bir tekniğin gerçek bir karşılaşmada işe yarayıp yaramadığı görülür.</p>
-      </div>
+    <span class="label">Disiplinler</span>
+    <h2 id="dis-t">HEMA'da hangi silahlar çalışılır?</h2>
+    <p class="intro">Odak noktamız uzun kılıç. HEMA dünyasında çalışılan diğer başlıca disiplinler de şunlar:</p>
+    <div class="credits">
+      <article class="credit"><h3><small lang="en">Longsword</small><span>Uzun kılıç<span class="mark">Odak</span></span></h3><p>İki elle kullanılan, en yaygın çalışılan HEMA silahı. Liechtenauer ve Meyer geleneklerini temel alıyoruz.</p></article>
+    </div>
+    <div class="dis-spread">
+      <table class="roster" aria-labelledby="dis-t">
+        <tr><th scope="row"><small lang="en">Sabre · Türk kılıcı</small>Kılıç ve Türk kılıcı<span class="mark soon">Planlanan</span></th><td>Programa eklemeyi planladığımız disiplinler. Kulübümüz yalnızca Avrupa kaynaklarıyla sınırlı kalmayacak.</td></tr>
+        <tr><th scope="row"><small lang="en">Rapier</small>Rapier</th><td>İtalyan ve İspanyol tarzı, thrust'a dayalı ince kılıç.</td></tr>
+        <tr><th scope="row"><small lang="en">Sword &amp; Buckler</small>Kılıç ve kalkan</th><td>Tek elli kılıç ve küçük yumruk kalkanı (buckler).</td></tr>
+        <tr><th scope="row"><small lang="en">Military Sabre</small>Askeri kılıç</th><td>18. ve 19. yüzyılın askeri süvari ve piyade kılıcı.</td></tr>
+        <tr><th scope="row"><small lang="en">Messer</small>Messer</th><td>Alman geleneğinin tek elli, tek ağızlı kesici kılıcı.</td></tr>
+        <tr><th scope="row"><small lang="en">Polearms</small>Uzun saplı silahlar</th><td>Mızrak, balta ve teber; özellikle zırhlı dövüşte kullanılır.</td></tr>
+        <tr><th scope="row"><small lang="en">Ringen</small>Güreş</th><td>Silahsız güreş ve yakın dövüş teknikleri; kılıçlı güreşin de temelidir.</td></tr>
+      </table>
+      <figure class="inset slim">
+        <div class="lit" style="--gx:50%;--gy:22%">
+          <img src="{{root}}img/meyer/004.webp" width="610" height="710" loading="lazy" alt="" style="object-position:50% 20%">
+        </div>
+        <figcaption><span lang="de">Joachim Meyer</span>, 1570 · <span lang="de">Vom Tag (Hochhut)</span></figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<section class="section" id="disiplinler" aria-labelledby="dis-t">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Disiplinler</div>
-      <h2 class="title" id="dis-t">HEMA'da hangi silahlar çalışılır?</h2>
-      <p>Odak noktamız uzun kılıç. HEMA dünyasında çalışılan diğer başlıca disiplinler de şunlar:</p>
-    </div>
-    <div class="cards">
-      <article class="dcard"><span class="tag">Odak</span><h3><small lang="en">Longsword</small>Uzun kılıç</h3><p>İki elle kullanılan, en yaygın çalışılan HEMA silahı. Liechtenauer ve Meyer geleneklerini temel alıyoruz.</p></article>
-      <article class="dcard"><span class="tag soon">Planlanan</span><h3><small lang="en">Sabre · Türk kılıcı</small>Kılıç ve Türk kılıcı</h3><p>Programa eklemeyi planladığımız disiplinler. Kulübümüz yalnızca Avrupa kaynaklarıyla sınırlı kalmayacak.</p></article>
-      <article class="dcard"><h3><small lang="en">Rapier</small>Rapier</h3><p>İtalyan ve İspanyol tarzı, thrust'a dayalı ince kılıç.</p></article>
-      <article class="dcard"><h3><small lang="en">Sword &amp; Buckler</small>Kılıç ve kalkan</h3><p>Tek elli kılıç ve küçük yumruk kalkanı (buckler).</p></article>
-      <article class="dcard"><h3><small lang="en">Military Sabre</small>Askeri kılıç</h3><p>18. ve 19. yüzyılın askeri süvari ve piyade kılıcı.</p></article>
-      <article class="dcard"><h3><small lang="en">Messer</small>Messer</h3><p>Alman geleneğinin tek elli, tek ağızlı kesici kılıcı.</p></article>
-      <article class="dcard"><h3><small lang="en">Polearms</small>Uzun saplı silahlar</h3><p>Mızrak, balta ve teber; özellikle zırhlı dövüşte kullanılır.</p></article>
-      <article class="dcard"><h3><small lang="en">Ringen</small>Güreş</h3><p>Silahsız güreş ve yakın dövüş teknikleri; kılıçlı güreşin de temelidir.</p></article>
-    </div>
+<figure class="band hung">
+  <div class="lit" style="--gx:52%;--gy:34%">
+    <img src="{{root}}img/meyer/043.webp" width="630" height="600" loading="lazy" style="object-position:50% 30%"
+      alt="Joachim Meyer, 1570: K plakası, soldaki büyük figür">
   </div>
-</section>
+  <figcaption><span lang="de">Joachim Meyer</span>, 1570 · K plakası</figcaption>
+</figure>
 
-<div class="divider" aria-hidden="true"></div>
-
-<section class="section alt" id="antrenman" aria-labelledby="ant-t">
-  <div class="wrap two">
+<section class="sec" id="antrenman" aria-labelledby="ant-t" style="--lx:25%;--ly:50%">
+  <div class="wrap two ant">
     <div>
-      <div class="section-head">
-        <div class="eyebrow">Antrenman</div>
-        <h2 class="title" id="ant-t">Antrenman yerimiz: 4x4 Sport Center Uncalı</h2>
-      </div>
-      <dl class="schedule">
+      <span class="label">Antrenman</span>
+      <h2 id="ant-t">Antrenman yerimiz: 4x4 Sport Center Uncalı</h2>
+      <dl class="facts">
         <dt>Yer</dt><dd>4x4 Sport Center Uncalı (kapalı salon)</dd>
         <dt>Adres</dt><dd>Molla Yusuf Mah., Hürriyet Cd. No:51, Uncalı, Konyaaltı / Antalya</dd>
       </dl>
       <div class="cta">
-        <a class="btn btn-teal" href="{{maps}}" rel="noopener" target="_blank">{{icon:pin}}Google Haritalar'da aç</a>
+        <a class="btn" href="{{maps}}" rel="noopener" target="_blank">{{icon:pin}}Google Haritalar'da aç</a>
       </div>
+      <figure class="inset strip">
+        <div class="lit" style="--gx:30%;--gy:45%">
+          <img src="{{root}}img/meyer/012.webp" width="520" height="360" loading="lazy" alt="" style="object-position:50% 30%">
+        </div>
+        <figcaption><span lang="de">Joachim Meyer</span>, 1570 · <span lang="de">Unterhau</span></figcaption>
+      </figure>
     </div>
-    <div class="map">
-      <iframe title="4x4 Sport Center Uncalı haritası" src="https://www.google.com/maps?q=4x4+Sport+Center+Uncal%C4%B1,+Antalya&amp;output=embed&amp;hl=tr" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-    </div>
+    <figure class="place">
+      <svg viewBox="0 0 400 640" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="map-t">
+        <title id="map-t">Temsili kroki: Uncalı'da Hürriyet Caddesi üzerinde 4x4 Sport Center</title>
+        <defs>
+          <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 0V7" stroke="#4d3824" stroke-width="1.1"/></pattern>
+          <radialGradient id="cg"><stop offset="0" stop-color="#ffb25c" stop-opacity=".5"/><stop offset=".45" stop-color="#ffb25c" stop-opacity=".16"/><stop offset="1" stop-color="#ffb25c" stop-opacity="0"/></radialGradient>
+          <radialGradient id="mfade" cx="59%" cy="56%" r="70%"><stop offset=".3" stop-color="#0c0806" stop-opacity="0"/><stop offset="1" stop-color="#0c0806" stop-opacity=".9"/></radialGradient>
+          <path id="s1" d="M-20 150 C90 165 190 120 300 140 S420 170 430 160"/>
+          <path id="s2" d="M-20 500 C110 482 230 530 430 498"/>
+          <path id="s3" d="M70 -20 C84 140 52 380 92 660"/>
+          <path id="s4" d="M332 -20 C312 180 350 420 318 660"/>
+          <path id="s5" d="M92 430 C150 418 200 446 252 436 S300 420 336 428"/>
+          <path id="s6" d="M172 -20 C180 90 160 220 178 330"/>
+          <path id="hu" d="M-20 340 C120 322 270 350 430 326"/>
+        </defs>
+        <rect width="400" height="640" fill="url(#hatch)" opacity=".6"/>
+        <g stroke="#e0c27a" stroke-width=".5" opacity=".1"><path d="M0 80H400M0 240H400M0 400H400M0 560H400M80 0V640M240 0V640"/></g>
+        <g fill="none" stroke-linecap="round">
+          <g stroke="#6b4e2e" stroke-width="13"><use href="#s1"/><use href="#s2"/><use href="#s3"/><use href="#s4"/></g>
+          <g stroke="#6b4e2e" stroke-width="8"><use href="#s5"/><use href="#s6"/></g>
+          <g stroke="#140e09" stroke-width="11"><use href="#s1"/><use href="#s2"/><use href="#s3"/><use href="#s4"/></g>
+          <g stroke="#140e09" stroke-width="6"><use href="#s5"/><use href="#s6"/></g>
+          <use href="#hu" stroke="#c9a55c" stroke-width="21" opacity=".75"/>
+          <use href="#hu" stroke="#1a120b" stroke-width="17"/>
+          <use href="#hu" stroke="#E0C27A" stroke-width=".8" stroke-dasharray="6 5" opacity=".7"/>
+        </g>
+        <rect width="400" height="640" fill="url(#mfade)"/>
+        <text font-family="Spectral,serif" font-style="italic" font-size="15" fill="#ecd59f" letter-spacing=".4" dy="-15"><textPath href="#hu" startOffset="12%">Hürriyet Cd.</textPath></text>
+        <circle cx="237" cy="362" r="78" fill="url(#cg)"/>
+        <rect x="219" y="349" width="36" height="26" fill="#3a2817" stroke="#E0C27A" stroke-width=".8" transform="rotate(-3 237 362)"/>
+        <circle cx="237" cy="362" r="20" fill="none" stroke="#E0C27A" stroke-width=".7" stroke-dasharray="2 3" opacity=".55"/>
+        <circle cx="237" cy="362" r="11" fill="none" stroke="#E0C27A" stroke-width=".9"/>
+        <circle cx="237" cy="362" r="4.5" fill="#f6e7c3"/>
+        <path d="M237 382V404" stroke="#E0C27A" stroke-width=".8"/>
+        <g transform="translate(237 436)">
+          <rect x="-90" y="-32" width="180" height="64" fill="#120c08" stroke="#E0C27A" stroke-width=".9"/>
+          <rect x="-85" y="-27" width="170" height="54" fill="none" stroke="#9A7631" stroke-width=".5"/>
+          <text y="-3" text-anchor="middle" fill="#f3e4c6" font-family="Cinzel,serif" font-size="14.5" letter-spacing=".5">4x4 Sport Center</text>
+          <text y="16" text-anchor="middle" fill="#cbbb9e" font-family="Spectral,serif" font-style="italic" font-size="13">No:51 · Uncalı</text>
+        </g>
+        <g transform="translate(262 98)">
+          <circle r="19" fill="#120c08" stroke="#9A7631" stroke-width=".7"/>
+          <path d="M0 -27L5 -5 27 0 5 5 0 27 -5 5 -27 0 -5 -5Z" fill="none" stroke="#E0C27A" stroke-width=".8"/>
+          <path d="M0 -27L5 -5 0 0 -5 -5Z" fill="#E0C27A"/>
+          <text y="-33" text-anchor="middle" fill="#E0C27A" font-family="Cinzel,serif" font-size="12">K</text>
+        </g>
+      </svg>
+      <figcaption>Molla Yusuf Mah., Hürriyet Cd. No:51, Uncalı, Konyaaltı / Antalya</figcaption>
+    </figure>
   </div>
 </section>
 
-<section class="section" id="ansiklopedi" aria-labelledby="ans-t">
+<section class="sec vellum" id="ansiklopedi" aria-labelledby="ans-t" style="--lx:50%;--ly:42%">
   <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">HEMA Ansiklopedisi</div>
-      <h2 class="title" id="ans-t">Ustaların kitaplarından: uzun kılıç ansiklopedisi</h2>
-      <p>Çalıştığımız üç temel kaynağı, tüm çizimleri ve Türkçe açıklamalarıyla birlikte burada topladık. Guard'lar, cut'lar, bind ve Handarbeit, güreş ve zırhlı dövüş; hepsi çizim çizim.</p>
+    <div class="orn" aria-hidden="true"><svg viewBox="0 0 64 64" width="44" height="44" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M17.5 46.5 54 10" stroke-width="2"/><path d="M12.5 41.5 22.5 51.5" stroke-width="2.2"/><path d="M17.5 46.5 11.5 52.5" stroke-width="3"/><circle cx="10" cy="54" r="2.4" fill="currentColor" stroke="none"/><path d="M46.5 46.5 10 10" stroke-width="2"/><path d="M51.5 41.5 41.5 51.5" stroke-width="2.2"/><path d="M46.5 46.5 52.5 52.5" stroke-width="3"/><circle cx="54" cy="54" r="2.4" fill="currentColor" stroke="none"/></svg></div>
+    <div class="narrow center">
+      <span class="label">HEMA Ansiklopedisi</span>
+      <h2 id="ans-t">Ustaların kitaplarından: uzun kılıç ansiklopedisi</h2>
+      <p class="intro" style="margin-inline:auto">Çalıştığımız üç temel kaynağı, tüm çizimleri ve Türkçe açıklamalarıyla birlikte burada topladık. Guard'lar, cut'lar, bind ve Handarbeit, güreş ve zırhlı dövüş; hepsi çizim çizim.</p>
     </div>
     <div class="books">
       <a class="book" href="{{root}}meyer-1570/">
-        <img src="{{root}}img/meyer/thumbs/050.webp" width="520" height="339" alt="Joachim Meyer 1570, Ochs ve Pflug duruşlarını gösteren gravür plakası" loading="lazy">
-        <div><div class="eyebrow" lang="en">Joachim Meyer · 1570</div><h3>Meyer Uzun Kılıç Atlası</h3><p>11 guard, 9 cut, Handarbeit sözlüğü, Ringen sahneleri ve 16 tam gravür plakası. 64 görsel.</p><span class="go">Atlası aç →</span></div>
+        <div class="still lit"><img src="{{root}}img/meyer/thumbs/050.webp" width="520" height="339" loading="lazy" alt="Joachim Meyer 1570, Ochs ve Pflug duruşlarını gösteren gravür plakası"></div>
+        <p class="by" lang="en">Joachim Meyer · 1570</p>
+        <h3>Meyer Uzun Kılıç Atlası</h3>
+        <p>11 guard, 9 cut, Handarbeit sözlüğü, Ringen sahneleri ve 16 tam gravür plakası. 64 görsel.</p>
+        <span class="go">Atlası aç →</span>
       </a>
       <a class="book" href="{{root}}liechtenauer/">
-        <img src="{{root}}img/liechtenauer/019.webp" width="341" height="287" alt="Liechtenauer geleneğinden Zornhau (öfke kesişi) el yazması çizimi" loading="lazy">
-        <div><div class="eyebrow" lang="de">Johannes Liechtenauer · Zettel</div><h3><span lang="de">Liechtenauer</span> Atlası</h3><p>Dört guard, beş usta cut (Meisterhäue), taktikler, Ringen ve Kampffechten. 27 kategori, 138 çizim.</p><span class="go">Atlası aç →</span></div>
+        <div class="still lit"><img src="{{root}}img/liechtenauer/019.webp" width="341" height="287" loading="lazy" alt="Liechtenauer geleneğinden Zornhau (öfke kesişi) el yazması çizimi"></div>
+        <p class="by" lang="de">Johannes Liechtenauer · Zettel</p>
+        <h3><span lang="de">Liechtenauer</span> Atlası</h3>
+        <p>Dört guard, beş usta cut (Meisterhäue), taktikler, Ringen ve Kampffechten. 27 kategori, 138 çizim.</p>
+        <span class="go">Atlası aç →</span>
       </a>
       <a class="book" href="{{root}}fiore-dei-liberi/">
-        <img src="{{root}}img/fiore/150.webp" width="341" height="287" alt="Fiore dei Liberi, Getty el yazması: Posta di Donna guard'ı" loading="lazy">
-        <div><div class="eyebrow" lang="it">Fiore dei Liberi · ~1400</div><h3><span lang="it">Fior di Battaglia</span> Atlası</h3><p>Abrazare, Daga, Spada'nın 12 guard'ı, Zogho Largo ve Stretto, zırhlı dövüş ve at üstünde dövüş. 35 kategori, 310 çizim.</p><span class="go">Atlası aç →</span></div>
+        <div class="still lit"><img src="{{root}}img/fiore/150.webp" width="341" height="287" loading="lazy" alt="Fiore dei Liberi, Getty el yazması: Posta di Donna guard'ı"></div>
+        <p class="by" lang="it">Fiore dei Liberi · ~1400</p>
+        <h3><span lang="it">Fior di Battaglia</span> Atlası</h3>
+        <p>Abrazare, Daga, Spada'nın 12 guard'ı, Zogho Largo ve Stretto, zırhlı dövüş ve at üstünde dövüş. 35 kategori, 310 çizim.</p>
+        <span class="go">Atlası aç →</span>
       </a>
     </div>
     <dl class="terms">
-      <div><dt><a href="{{root}}liechtenauer/#ochs">Ochs · Pflug · Vom Tag · Alber</a></dt><dd>Liechtenauer'in dört ana guard'ı: öküz, saban, çatı ve ahmak.</dd></div>
-      <div><dt><a href="{{root}}liechtenauer/#zornhau">Zornhau</a></dt><dd>Öfke cut'ı; omuzdan atılan, yukarıdan gelen her vuruşu point'le kıran ilk usta cut.</dd></div>
-      <div><dt><a href="{{root}}liechtenauer/#zwerchhau">Zwerchhau</a></dt><dd>Hilt başın üstündeyken yatay atılan cut; Vom Tag'ı kırar.</dd></div>
-      <div><dt><a href="{{root}}liechtenauer/#versetzen">Vier Versetzen</a></dt><dd>Dört parry: dört usta cut dört guard'ı kırar.</dd></div>
-      <div><dt><a href="{{root}}meyer-1570/#g0">Vor · Nach · Indes</a></dt><dd>Önce, sonra ve “aynı anda”: tüm sanatın kaynağı sayılan üç kavram.</dd></div>
-      <div><dt><a href="{{root}}meyer-1570/#g2">Handarbeit</a></dt><dd>Meyer'in Handarbeit'ı: bind'dan sonra Winden, Duplieren, Nachreisen ve diğerleri.</dd></div>
+      <div><dt><a href="{{root}}liechtenauer/#ochs" lang="de">Ochs · Pflug · Vom Tag · Alber</a></dt><dd>Liechtenauer'in dört ana guard'ı: öküz, saban, çatı ve ahmak.</dd></div>
+      <div><dt><a href="{{root}}liechtenauer/#zornhau" lang="de">Zornhau</a></dt><dd>Öfke cut'ı; omuzdan atılan, yukarıdan gelen her vuruşu point'le kıran ilk usta cut.</dd></div>
+      <div><dt><a href="{{root}}liechtenauer/#zwerchhau" lang="de">Zwerchhau</a></dt><dd>Hilt başın üstündeyken yatay atılan cut; Vom Tag'ı kırar.</dd></div>
+      <div><dt><a href="{{root}}liechtenauer/#versetzen" lang="de">Vier Versetzen</a></dt><dd>Dört parry: dört usta cut dört guard'ı kırar.</dd></div>
+      <div><dt><a href="{{root}}meyer-1570/#g0" lang="de">Vor · Nach · Indes</a></dt><dd>Önce, sonra ve “aynı anda”: tüm sanatın kaynağı sayılan üç kavram.</dd></div>
+      <div><dt><a href="{{root}}meyer-1570/#g2" lang="de">Handarbeit</a></dt><dd>Meyer'in Handarbeit'ı: bind'dan sonra Winden, Duplieren, Nachreisen ve diğerleri.</dd></div>
       <div><dt><a href="{{root}}fiore-dei-liberi/#largo" lang="it">Zogho Largo · Zogho Stretto</a></dt><dd>Fiore'de kılıçlar point'e yakın cross olursa geniş oyun, yarı bıçakta cross olursa dar oyun.</dd></div>
       <div><dt><a href="{{root}}fiore-dei-liberi/#poste" lang="it">Posta di Donna · Porta di Ferro</a></dt><dd>Fiore'nin on iki guard'ından ikisi; aynı guard'lar her silahta yeniden karşımıza çıkar.</dd></div>
     </dl>
   </div>
 </section>
 
-<div class="divider" aria-hidden="true"></div>
+<figure class="band scope">
+  <div class="lit" style="--gx:52%;--gy:40%">
+    <img src="{{root}}img/meyer/049.webp" width="1100" height="718" loading="lazy"
+      alt="Joachim Meyer, 1570: Langort plakası">
+  </div>
+  <figcaption><span lang="de">Joachim Meyer</span>, 1570 · <span lang="de">Langort</span> plakası</figcaption>
+</figure>
 
-<section class="section alt" id="basin" aria-labelledby="bas-t">
+<section class="sec" id="basin" aria-labelledby="bas-t" style="--lx:78%;--ly:70%">
   <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Basında</div>
-      <h2 class="title" id="bas-t">Basında <span lang="en">Lycian Fighters</span></h2>
-    </div>
+    <span class="label">Basında</span>
+    <h2 id="bas-t">Basında <span lang="en">Lycian Fighters</span></h2>
     <div class="press">
       <a href="https://www.antalyagundem.com.tr/avrupa-savas-sanatlari-lycian-fighters-ile-antalyaya-geldi" rel="noopener" target="_blank">
         <span class="src">Antalya Gündem · 4 Temmuz 2026</span>
@@ -156,22 +278,22 @@
   </div>
 </section>
 
-<section class="section" id="sss" aria-labelledby="sss-t">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">SSS</div>
-      <h2 class="title" id="sss-t">Sık sorulan sorular</h2>
-    </div>
+<section class="sec" id="sss" aria-labelledby="sss-t" style="padding-top:0;--lx:40%;--ly:80%">
+  <div class="wrap narrow">
+    <div class="orn" aria-hidden="true"><svg viewBox="0 0 64 64" width="44" height="44" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M17.5 46.5 54 10" stroke-width="2"/><path d="M12.5 41.5 22.5 51.5" stroke-width="2.2"/><path d="M17.5 46.5 11.5 52.5" stroke-width="3"/><circle cx="10" cy="54" r="2.4" fill="currentColor" stroke="none"/><path d="M46.5 46.5 10 10" stroke-width="2"/><path d="M51.5 41.5 41.5 51.5" stroke-width="2.2"/><path d="M46.5 46.5 52.5 52.5" stroke-width="3"/><circle cx="54" cy="54" r="2.4" fill="currentColor" stroke="none"/></svg></div>
+    <span class="label">SSS</span>
+    <h2 id="sss-t">Sık sorulan sorular</h2>
     <div class="faq">{{faq}}</div>
   </div>
 </section>
 
-<section class="section alt" id="iletisim" aria-labelledby="ilt-t">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">İletişim</div>
-      <h2 class="title" id="ilt-t">Bize ulaşın</h2>
-      <p>Seminer, basın ya da iş birliği için yazın.</p>
+<section class="sec closing" id="iletisim" aria-labelledby="ilt-t">
+  <hr class="hair">
+  <div class="wrap close-in">
+    <div class="close-h">
+      <span class="label">İletişim</span>
+      <h2 id="ilt-t">Bize ulaşın</h2>
+      <p class="intro">Seminer, basın ya da iş birliği için yazın.</p>
     </div>
     <div class="contact">
       <a href="{{wa}}" rel="noopener" target="_blank">{{icon:whatsapp}}<div><b>WhatsApp</b><span>0534 522 51 73</span></div></a>
